@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: xray-vpn
+    env: docker
+    plan: free
+    healthCheckPath: /
+    numInstances: 1
+    envVars:
+      - key: XRAY_CONFIG
+        value: ""
